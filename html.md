@@ -10,7 +10,7 @@ Tevens bevat HTML enkele complexere elementen zoals tabellen, formulieren of spe
      <head>
            <title>...</title>
      </head>
-     <body>
+     <body>...
 
      </body>
 </html>
